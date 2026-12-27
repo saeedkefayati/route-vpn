@@ -1,5 +1,22 @@
 # Route Atlas
 
+[Open the rule builder](https://saeedkefayati.github.io/route-vpn/) · [Offline edition](https://saeedkefayati.github.io/route-vpn/atlas-offline.html) · [Daily builds](https://github.com/saeedkefayati/route-vpn/actions/workflows/publish.yml) · [Checksums](https://raw.githubusercontent.com/saeedkefayati/route-vpn/dist/SHA256SUMS)
+
+## GL.iNet subscriptions
+
+Copy a TXT link into the VPN destination policy. Share Selection opens the interactive builder. For custom combinations, download TXT or register a preset for daily updates.
+
+| Host | Full Iran | Social, IP first | AI |
+| --- | --- | --- | --- |
+| GitHub Raw | [Iran TXT](https://raw.githubusercontent.com/saeedkefayati/route-vpn/dist/v1/glinet/ir/full-iran.txt) | [Social TXT](https://raw.githubusercontent.com/saeedkefayati/route-vpn/dist/v1/glinet/sets/social-ip-first.txt) | [AI TXT](https://raw.githubusercontent.com/saeedkefayati/route-vpn/dist/v1/glinet/sets/ai.txt) |
+| jsDelivr | [Iran TXT](https://cdn.jsdelivr.net/gh/saeedkefayati/route-vpn@dist/v1/glinet/ir/full-iran.txt) | [Social TXT](https://cdn.jsdelivr.net/gh/saeedkefayati/route-vpn@dist/v1/glinet/sets/social-ip-first.txt) | [AI TXT](https://cdn.jsdelivr.net/gh/saeedkefayati/route-vpn@dist/v1/glinet/sets/ai.txt) |
+| GitHub Pages | [Iran TXT](https://saeedkefayati.github.io/route-vpn/v1/glinet/ir/full-iran.txt) | [Social TXT](https://saeedkefayati.github.io/route-vpn/v1/glinet/sets/social-ip-first.txt) | [AI TXT](https://saeedkefayati.github.io/route-vpn/v1/glinet/sets/ai.txt) |
+| Netlify | [Iran TXT](https://saeedkefayati-route-vpn.netlify.app/v1/glinet/ir/full-iran.txt) | [Social TXT](https://saeedkefayati-route-vpn.netlify.app/v1/glinet/sets/social-ip-first.txt) | [AI TXT](https://saeedkefayati-route-vpn.netlify.app/v1/glinet/sets/ai.txt) |
+
+Scheduled refresh runs at 02:17 UTC. Mirrors can lag behind the latest successful build. Save the offline edition while connected. If a host is unavailable, switch to another link in the same column.
+
+## Project guide
+
 Build searchable routing sets and plain-text GL.iNet subscriptions without a server, database, sign-in or private keys. The first catalog includes Iran's 17 requested sets. Other countries use GeoIP. Global GeoSite lists V2Fly tags. Choose a country, select a preset or individual rows, and preview or download the result. The Windscribe directory is separate from routing.
 
 ## Run locally
