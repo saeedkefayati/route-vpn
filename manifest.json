@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27T12:03:13.827Z",
+  "date": "2026-12-27T12:57:54.035Z",
   "origins": [
     {
       "repo": "v2fly/domain-list-community",
@@ -35,7 +35,7 @@
       "repo": "farshidmousavii/iran-ip-ranges",
       "ref": "daily-2026-12-27",
       "file": "iran-ip-ranges.zip",
-      "hash": "f1ea1bc09f7c917ae443583b5cbc558937d23f4c50e73a68e88669c4aaf77e64"
+      "hash": "9da84b4a42ac019c12cd6fb58f97242c51b6589326b201e271e9d1d4d04cc0a0"
     },
     {
       "repo": "bootmortis/iran-hosted-domains",
@@ -309,6 +309,7 @@
     "GitHub Raw": "https://raw.githubusercontent.com/saeedkefayati/route-vpn/dist",
     "jsDelivr": "https://cdn.jsdelivr.net/gh/saeedkefayati/route-vpn@dist",
     "GitHub Pages": "https://saeedkefayati.github.io/route-vpn",
+    "Cloudflare": "https://route-vpn.pages.dev",
     "Netlify": "https://saeedkefayati-route-vpn.netlify.app"
   },
   "files": {
