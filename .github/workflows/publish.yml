@@ -52,6 +52,9 @@ jobs:
           EXTRA_MIRRORS: ${{ vars.EXTRA_MIRRORS }}
         run: |
           npm run build
+          # Keep the subscription directory available on every static mirror.
+          sed '/^## Custom lists$/,$d' README.md > dist/README.md
+          (cd dist && sha256sum README.md >> SHA256SUMS)
           (cd dist && sha256sum --check --quiet SHA256SUMS)
           wc -l dist/v1/glinet/ir/*.txt >> "$GITHUB_STEP_SUMMARY"
       - name: Browser checks
