@@ -1,0 +1,4 @@
+teamviewer.cn
+teamviewer.com
+teamviewer.us
+teamviewer.com.cdn.cloudflare.net

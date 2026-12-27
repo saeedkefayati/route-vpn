@@ -1,0 +1,6 @@
+fastly-insights.com
+fastly.com
+fastly.io
+fastly.net
+fastlydns.net
+fastlylabs.com

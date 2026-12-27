@@ -1,0 +1,3 @@
+viu.com
+viu.tv
+api.viu.now.com

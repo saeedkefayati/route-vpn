@@ -1,0 +1,4 @@
+gitlab-static.net
+gitlab.com
+gitlab.net
+gitlab-assets.oss-cn-hongkong.aliyuncs.com

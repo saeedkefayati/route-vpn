@@ -1,0 +1,3 @@
+githubcopilot.com
+copilot-workspace.githubnext.com
+production-copilot-host-westus.webpubsub.azure.com
