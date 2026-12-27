@@ -307,7 +307,8 @@
   "repo": "saeedkefayati/route-vpn",
   "mirrors": {
     "GitHub Raw": "https://raw.githubusercontent.com/saeedkefayati/route-vpn/dist",
-    "jsDelivr": "https://cdn.jsdelivr.net/gh/saeedkefayati/route-vpn@dist"
+    "jsDelivr": "https://cdn.jsdelivr.net/gh/saeedkefayati/route-vpn@dist",
+    "GitHub Pages": "https://saeedkefayati.github.io/route-vpn"
   },
   "files": {
     "v1/glinet/ir/geosite-ir.txt": {
