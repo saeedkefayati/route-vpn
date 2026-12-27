@@ -2,6 +2,8 @@
 
 [Open the rule builder](https://saeedkefayati.github.io/route-vpn/) · [Offline edition](https://saeedkefayati.github.io/route-vpn/atlas-offline.html) · [Daily builds](https://github.com/saeedkefayati/route-vpn/actions/workflows/publish.yml) · [Checksums](https://raw.githubusercontent.com/saeedkefayati/route-vpn/dist/SHA256SUMS)
 
+Alternative builders: [Cloudflare Pages](https://route-vpn.pages.dev/) · [Netlify](https://saeedkefayati-route-vpn.netlify.app/)
+
 ## GL.iNet subscriptions
 
 Copy a TXT link into the VPN destination policy. Share Selection opens the interactive builder. For custom combinations, download TXT or register a preset for daily updates.
@@ -12,6 +14,7 @@ Copy a TXT link into the VPN destination policy. Share Selection opens the inter
 | jsDelivr | [Iran TXT](https://cdn.jsdelivr.net/gh/saeedkefayati/route-vpn@dist/v1/glinet/ir/full-iran.txt) | [Social TXT](https://cdn.jsdelivr.net/gh/saeedkefayati/route-vpn@dist/v1/glinet/sets/social-ip-first.txt) | [AI TXT](https://cdn.jsdelivr.net/gh/saeedkefayati/route-vpn@dist/v1/glinet/sets/ai.txt) |
 | GitHub Pages | [Iran TXT](https://saeedkefayati.github.io/route-vpn/v1/glinet/ir/full-iran.txt) | [Social TXT](https://saeedkefayati.github.io/route-vpn/v1/glinet/sets/social-ip-first.txt) | [AI TXT](https://saeedkefayati.github.io/route-vpn/v1/glinet/sets/ai.txt) |
 | Netlify | [Iran TXT](https://saeedkefayati-route-vpn.netlify.app/v1/glinet/ir/full-iran.txt) | [Social TXT](https://saeedkefayati-route-vpn.netlify.app/v1/glinet/sets/social-ip-first.txt) | [AI TXT](https://saeedkefayati-route-vpn.netlify.app/v1/glinet/sets/ai.txt) |
+| Cloudflare Pages | [Iran TXT](https://route-vpn.pages.dev/v1/glinet/ir/full-iran.txt) | [Social TXT](https://route-vpn.pages.dev/v1/glinet/sets/social-ip-first.txt) | [AI TXT](https://route-vpn.pages.dev/v1/glinet/sets/ai.txt) |
 
 Scheduled refresh runs at 02:17 UTC. Mirrors can lag behind the latest successful build. Save the offline edition while connected. If a host is unavailable, switch to another link in the same column.
 
