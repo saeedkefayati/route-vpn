@@ -1,0 +1,4 @@
+{
+  "iran-core": ["geoip:ir", "geosite:ir"],
+  "banking": ["geosite:category-bank-ir", "geosite:category-payment-ir"]
+}

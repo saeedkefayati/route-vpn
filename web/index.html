@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Route Atlas — Routing rule builder</title>
+    <meta
+      name="description"
+      content="Search domain and IP sets and build downloadable routing files for GL.iNet, sing-box, Xray and Hysteria 2."
+    />
+    <style>
+      /*STYLE*/
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="wrap">
+        <a href="#" class="logo"
+          ><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path fill="#245aff" d="M1 23 14 2h6L7 23zm9 0L22 4l9 15h-7l-2-4-5 8z" />
+            <path fill="#00a6ac" d="M7 26h22l2 4H4z" /></svg
+          >Route Atlas</a
+        >
+        <div class="menu">
+          <a href="#builder" class="active">Rule builder</a><button id="lookup">Lookup</button
+          ><button id="sources">Sources</button><button id="locations">Locations</button
+          ><button id="guide">Setup guide</button>
+        </div>
+        <a class="btn secondary" id="offline" href="atlas-offline.html" download data-i="offline"
+          >Save offline</a
+        ><a id="git" class="square" aria-label="GitHub repository" data-i="github" hidden></a>
+      </nav>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <canvas id="globe" width="1440" height="510" aria-hidden="true"></canvas>
+        <div class="intro">
+          <div class="row">
+            <label class="country"
+              ><i data-i="globe"></i
+              ><select id="country" aria-label="Country or global catalog"></select
+              ><i data-i="down"></i></label
+            ><span id="date"></span>
+          </div>
+          <h1 id="title">Iran routing rules</h1>
+          <p id="subtitle">Choose domain and IP sets to build your routing file.</p>
+        </div>
+      </section>
+      <div class="corebar" id="builder"><strong>Choose an engine</strong><div id="engines"></div></div>
+<div class="work">
+        <section class="panel library">
+          <div class="pad">
+            <div class="row">
+              <h2>Rule sets</h2>
+              <span id="total" class="chip"></span
+              ><label id="presetBox" class="push"
+                ><select id="preset" aria-label="Choose a preset"></select></label
+              ><button class="link" id="reset">Reset</button>
+            </div>
+            <div id="topics"></div>
+<div id="scope" hidden><label>Region <select id="region"></select></label><button class="link" id="clear">Clear selection</button></div>
+<div class="filters">
+              <label class="search"
+                ><i data-i="search"></i
+                ><input
+                  type="search"
+                  id="search"
+                  placeholder="Search sets, domains or IP addresses"
+                  aria-label="Filter sets by name, domain, IP or tag"
+                /><kbd>/</kbd></label
+              >
+              <label class="select"
+                ><i data-i="filter"></i
+                ><select aria-label="Group" id="group"></select
+                ><i data-i="down"></i
+              ></label>
+            </div>
+            <div class="tabs">
+              <button class="active" data-t="all">All sets</button
+              ><button data-t="geosite">Domains</button><button data-t="geoip">IP ranges</button
+              ><button data-t="picked">Selected</button>
+            </div>
+          </div>
+          <div class="row head">
+            <input type="checkbox" id="all" aria-label="Select all filtered sets" /><span
+              id="visible"
+              >Rule set</span
+            ><span class="push">Entries</span><span class="blank"></span>
+          </div>
+          <div id="rows"></div>
+          <button id="more" class="link" hidden>Show more</button>
+        </section>
+        <aside class="panel pad">
+          <div class="row">
+            <h2>Your export</h2>
+            <button class="link push" id="preview" data-i="eye">Preview</button>
+          </div>
+          <div class="summary">
+            <div class="row">
+              <strong id="count" aria-live="polite"></strong><span>rules</span
+              ><span class="push" id="picked"></span>
+            </div>
+            <div class="bar"><div id="meter"></div></div>
+            <div class="row legend"><span id="domains"></span><span id="ips"></span></div>
+          </div>
+          <label class="field">Output format<select id="target"></select></label>
+          <label class="field" id="orderField"
+            >Rule order<select id="order">
+              <option value="domain">Domains first</option>
+              <option value="ip">IP ranges first</option>
+            </select></label
+          >
+          <label class="toggle"
+            ><input id="dedupe" type="checkbox" checked /> Remove duplicates
+            <span class="push" id="removed"></span
+          ></label>
+          <label class="toggle" id="commentField"><input id="clean" type="checkbox" checked>Remove comments</label>
+<button class="btn primary wide" id="download" data-i="download">Download file</button>
+          <button class="btn secondary wide" id="refs" hidden>Download Xray tags .txt</button>
+<p id="tagNote" hidden>Tag names require matching data files in Xray. Review the list before importing.</p>
+<button class="btn secondary wide" id="share" data-i="share">Share selection</button>
+          <button class="btn secondary wide" id="copy" data-i="link">Copy subscription URL</button>
+          <input readonly aria-label="Raw subscription URL" id="rawLink" hidden>
+<button id="recipe" class="link" hidden>Make this a daily subscription</button>
+<div class="row" id="mirrorField">
+            <label for="mirror">Mirror</label
+            ><select class="push" id="mirror"></select>
+          </div>
+          <p id="hint"></p>
+          <details>
+            <summary id="omitted"></summary>
+            <p id="why"></p>
+          </details>
+        </aside>
+      </div>
+      <footer>
+        Route Atlas <span>·</span>
+        <a href="https://db-ip.com/" rel="noreferrer">IP geolocation by DB-IP</a><span>·</span
+        ><button id="credits">Data credits</button
+        ><a class="push" id="report" href="manifest.json">Build report</a>
+      </footer>
+    </main>
+    <dialog>
+      <div class="row">
+        <h2 id="modalTitle"></h2>
+        <button data-i="close" class="square push" id="close" aria-label="Close"></button>
+      </div>
+      <div id="body"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <noscript
+      >Enable JavaScript to combine rules, or
+      <a href="v1/glinet/ir/full-iran.txt">download the full Iran list</a>.</noscript
+    >
+    <script>
+      /*APP*/
+    </script>
+  </body>
+</html>

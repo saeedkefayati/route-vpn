@@ -1,0 +1,5 @@
+{
+"Iran":["Chocolate4U/Iran-clash-rules","MiSaturo/GeoIP-DB-For-Iran","Arman2122/IR-Geo-DB","vbahadorzadeh/vpn_policy_routing_iran","Connect2IRAN/iranhosturl","netadminplus/mikrotik-iran-geoip","armanlife/iran-blocked-domains","mammadataei/openvpn-iran-domains-split-tunneling"],
+"Global":["Loyalsoldier/v2ray-rules-dat","MetaCubeX/meta-rules-dat","XTLS/Xray-rules-dat","Dunamis4tw/generate-geoip-geosite","gamesofts/v2ray-custom-geo","Ground-Zerro/Geo-Aggregator","kyochikuto/sing-box-geodata","runetfreedom/geodat2srs"],
+"Russia":["Nidelon/ru-block-v2ray-rules","kyoresuas/ru-direct","GrimbirdUsers/ru-routing-dat"]
+}

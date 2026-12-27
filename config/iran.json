@@ -1,0 +1,19 @@
+[
+  ["geosite:ir", "Iranian domains", "General"],
+  ["geoip:ir", "Iranian IP ranges", "Network"],
+  ["geosite:category-bank-ir", "Banks", "Finance"],
+  ["geosite:category-bourse-ir", "Stock exchanges", "Finance"],
+  ["geosite:category-payment-ir", "Payment gateways", "Finance"],
+  ["geosite:category-insurance-ir", "Insurance", "Finance"],
+  ["geosite:category-gov-ir", "Government", "Public services"],
+  ["geosite:category-education-ir", "Education", "Education"],
+  ["geosite:category-scholar-ir", "Academic resources", "Education"],
+  ["geosite:category-forums-ir", "Forums", "Community"],
+  ["geosite:category-social-media-ir", "Social media", "Community"],
+  ["geosite:category-media-ir", "Media", "Media"],
+  ["geosite:category-news-ir", "News", "Media"],
+  ["geosite:category-shopping-ir", "Shopping", "Commerce"],
+  ["geosite:category-tech-ir", "Technology", "Technology"],
+  ["geosite:category-travel-ir", "Travel", "Commerce"],
+  ["geosite:category-ir", "Iranian websites", "General"]
+]

@@ -1,0 +1,34 @@
+{
+  "name": "route-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "sync": "node src/sync.ts",
+    "build": "node src/build.ts",
+    "dev": "node scripts/serve.ts",
+    "verify": "npm run check && npm test && npm run build",
+    "browser": "node tests/browser.ts",
+    "discover": "node scripts/discover.ts"
+  },
+  "dependencies": {
+    "@bufbuild/protobuf": "2.17.0",
+    "@fontsource-variable/inter": "5.3.2",
+    "@types/node": "24.19.5",
+    "esbuild": "0.25.12",
+    "fflate": "0.8.2",
+    "ipaddr.js": "2.2.0",
+    "lucide": "0.468.0",
+    "prettier": "3.10.3",
+    "tldts": "7.6.10",
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "playwright-core": "1.57.0"
+  }
+}

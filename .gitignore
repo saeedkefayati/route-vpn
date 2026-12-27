@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build/
+.next-data/
+.old-data/
+.atlas-*/
+.env*
+.DS_Store

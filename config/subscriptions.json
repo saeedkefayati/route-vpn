@@ -1,0 +1,4 @@
+{
+  "social": ["geosite:meta","geoip:twitter","geosite:category-social-media-ir"],
+  "ai": ["geosite:openai","geosite:anthropic","geosite:google-gemini","geoip:openai"]
+}

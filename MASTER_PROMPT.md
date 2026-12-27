@@ -1,0 +1,25 @@
+# Route Atlas v2 • implementation brief
+
+Build and ship a working English static routing rule builder. Work directly in the repository. If an implementation exists, preserve existing export options, published file paths, URL state and Iran presets. Deliver code, fixtures, tests, an offline HTML edition and GitHub publication instructions. Run the checks. Report anything you could not verify. Leave deployment to the owner.
+
+## Product walkthrough
+
+Open the builder on GL.iNet VPN. Place engine selection before topics. Offer GL.iNet parental control, Xray, sing-box and Hysteria server ACL as distinct targets. Keep the export controls synchronized with the engine. Exclude D-Link. Use taste-skill and frontend-design when available. Use local Inter, restrained color, compact searchable rows with clear checkboxes and platform names, strong typographic hierarchy, visible keyboard focus and a live export preview. Keep Download prominent on mobile. Avoid marketing sections, decorative metrics and horizontal page overflow.
+
+Click Social to reveal platform groups with independently selectable GeoSite and GeoIP children. Show Global and country filters. Let the same Iranian social set appear under Social → Iran and Iran → Social with a single selection identity. Preserve selections while filtering. Indicate hidden selections and allow inspection and clear-all. Select visible affects filtered rows only. Support AI, finance, education, government, media, shopping, technology, networks and uncategorized tags. Derive geography only from explicit data. Search by label, tag, domain or IP with boundary-safe suffix and CIDR matching. Keep lookup queries local.
+
+## Data and contracts
+
+Use strict TypeScript on Node 24 and a static browser bundle with shared pure merge, selection and format functions. Use simple modules under src, web, config, scripts, tests and .github/workflows. Avoid runtime databases, accounts, per-user files and needless abstractions. Bundle an offline snapshot and fonts. Keep checked-in sources and generated dist separate. Prefer data-driven configuration.
+
+Ingest Chocolate4U/Iran-sing-box-rules for Iran, v2fly/domain-list-community for tags, v2fly/geoip for country ranges, Chocolate4U/Iran-v2ray-rules for service IPs, bootmortis/iran-hosted-domains for an optional Iran domain list and farshidmousavii/iran-ip-ranges for supplemental IPv4. Keep extra feeds opt-in. Preserve the 17-set Iran preset and full-iran.txt. Use pinned verified tools to decode binary formats. Preserve exact, suffix, keyword, regex, IPv4 and IPv6 semantics internally. Record source, revision, hash, retrieval time, licensing and unsupported rules. Never invent aliases or silently broaden unsupported filters. Show active and candidate sources separately. Keep public Windscribe location metadata isolated from routing. Never include credentials.
+
+## Outputs and delivery
+
+Provide deterministic TXT, domains-only, IP-only and target exports. GL.iNet VPN allows one plain domain, IPv4 or IPv4 CIDR per line. Parental control only accepts domains here. Default to deduplicated, comment-free TXT. With Remove comments disabled, write named section headers and actual surviving counts. Partition by IP-first or domain-first before grouping so headers never interleave types. Attribute duplicates deterministically. Preserve valid JSON. For Xray also export a compact list of supported geosite and geoip references, including external data file syntax when appropriate. Explain installed asset requirements and omissions. Keep the expanded output available.
+
+Serialize selected IDs, target, sorting, deduplication and comment preferences in a reloadable share URL. A subscription must return plain text without JavaScript. Generate both orders for registered GL.iNet presets and compatible singles. Configure config/subscriptions.json with social containing geosite:meta, geoip:twitter and geosite:category-social-media-ir, plus an AI example. Publish v1/glinet/sets/social-ip-first.txt. Only expose copyable subscription URLs for exact available outputs. For arbitrary selections offer local downloads and a downloadable configuration recipe to add a named preset on main. Never display fake hosts or blob URLs as public subscriptions.
+
+Run GitHub Actions on main push, manual dispatch and 17 2 * * * UTC. Refresh real inputs, validate and guard against major changes, test, build, verify checksums, publish dist and optionally Pages. Preserve the previous deployment on validation failure. Support GitHub Raw, jsDelivr and configured independent hosts. Run weekly read-only source discovery and require review before enabling a feed. Never publish from a pull request.
+
+Test Social across Iran and Global, AI, URL round trips, hidden selections, ordering with comments and duplicates, unsupported rules, compact references, presets, offline mode, mobile and desktop. Validate sing-box output with its compiler. Document repository setup, Pages variables, daily updates, diagnostics, device limitations and how to add a new source or preset.
