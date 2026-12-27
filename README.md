@@ -1,12 +1,18 @@
 # Route Atlas
 
+Build domain and IP lists for GL.iNet, Xray, sing-box and Hysteria. Choose services or countries, remove duplicates and download files locally.
+
+[![Build and publish](https://github.com/saeedkefayati/route-vpn/actions/workflows/publish.yml/badge.svg)](https://github.com/saeedkefayati/route-vpn/actions/workflows/publish.yml)
+
 [Open the rule builder](https://saeedkefayati.github.io/route-vpn/) · [Offline edition](https://saeedkefayati.github.io/route-vpn/atlas-offline.html) · [Daily builds](https://github.com/saeedkefayati/route-vpn/actions/workflows/publish.yml) · [Checksums](https://raw.githubusercontent.com/saeedkefayati/route-vpn/dist/SHA256SUMS)
 
 Alternative builders: [Cloudflare Pages](https://route-vpn.pages.dev/) · [Netlify](https://saeedkefayati-route-vpn.netlify.app/)
 
 ## GL.iNet subscriptions
 
-Copy a TXT link into the VPN destination policy. Share Selection opens the interactive builder. For custom combinations, download TXT or register a preset for daily updates.
+1. For GL.iNet VPN, copy **Iran TXT** from the table for the full Iran list. For parental control use the [domains-only list](https://saeedkefayati.github.io/route-vpn/v1/glinet/ir/parental.txt).
+2. Paste the TXT address into the destination policy on supported firmware. Choose whether to include or exclude these destinations and test a known domain. [GL.iNet guide](https://docs.gl-inet.com/router/en/4/tutorials/how_to_configure_domain_and_ip_filtering_rules_for_glinet_routers_via_an_online_text_file/)
+3. For a custom list, open the builder and download the file. **Share selection** opens a web page. Only direct TXT links work as router subscriptions.
 
 | Host | Full Iran | Social, IP first | AI |
 | --- | --- | --- | --- |
@@ -18,9 +24,15 @@ Copy a TXT link into the VPN destination policy. Share Selection opens the inter
 
 Scheduled refresh runs at 02:17 UTC. Mirrors can lag behind the latest successful build. Save the offline edition while connected. If a host is unavailable, switch to another link in the same column.
 
-## Project guide
+## Custom lists
 
-Build searchable routing sets and plain-text GL.iNet subscriptions without a server, database, sign-in or private keys. The first catalog includes Iran's 17 requested sets. Other countries use GeoIP. Global GeoSite lists V2Fly tags. Choose a country, select a preset or individual rows, and preview or download the result. The Windscribe directory is separate from routing.
+Choose GL.iNet VPN → Social and filter by region. Select Meta domains, Twitter IP ranges and Iranian social domains. The Social preset in config/subscriptions.json selects exactly these three sets. Turn on deduplication and Remove comments. Choose IP first. After publication, fetch the following path from the dist branch or Pages.
+
+    v1/glinet/sets/social-ip-first.txt
+
+For a custom world selection, use Make this a daily subscription. Merge the generated entry into config/subscriptions.json with a unique lowercase slug and push main. For the Iran-only catalog use config/presets.json. Shared selection links open HTML. A local offline snapshot built without host settings offers downloads. Commented TXT is for inspection. Keep comments removed for GL.iNet.
+
+Extra Iran feeds are opt-in under the world catalog. The hosted domain feed needs iran.dat for compact Xray references. The RIPE-derived feed has no native Xray reference. Twitter IPs require compatible service data. See NOTICE.txt and Sources for provenance. A tag lookup requires the corresponding data file on the target. Scheduled builds refresh dist, not the snapshot on main.
 
 ## Run locally
 
@@ -36,7 +48,7 @@ Open [the builder](http://127.0.0.1:4173/). The supplied data snapshot is suffic
 
 To refresh sources on Linux x86-64 run `npm run sync && npm run verify`. The refresh checks the official sing-box Linux archive against the pinned SHA-256 and extracts only the executable for SRS conversion. On macOS install sing-box separately and run `SING_BOX="$(command -v sing-box)" npm run sync`. On other architectures supply the absolute path with SING_BOX. Node builds and browser downloads use the same TypeScript implementation. No sing-box executable runs in the browser.
 
-## Publish once
+## Deploy your own fork
 
 1. Create an empty public repository and push the extracted project directory on branch **main**. Include the hidden .github folder. Review [third-party data terms](NOTICE.txt) before public redistribution. Grant the publication job permission to write the generated dist branch.
 2. To host the builder on GitHub Pages, select **Settings → Pages → GitHub Actions**. Add the repository Actions variable `PAGES_URL` with your actual project URL, usually `https://OWNER.github.io/REPO`. Without this variable, publishing still updates dist and generates Raw and jsDelivr links.
@@ -54,7 +66,7 @@ git remote add origin YOUR_GIT_URL
 git push -u origin main
 ```
 
-### URL contract
+## Builder URL and published files
 
 Example builder query (also accepts repeated set parameters or bare geoip-ir and geosite-ir keys)
 
@@ -66,25 +78,21 @@ Use `non-repetitive=0` to keep overlapping source entries across groups. Set `fo
 
 | Relative file | Use |
 |---|---|
-| v1/glinet/ir/full-iran.txt | Full GL.iNet selection. The same bytes are available as full iran.txt |
-| v1/glinet/ir/full-iran-ip-first.txt | Full selection with IP ranges first |
-| v1/glinet/ir/iran-core-ip-first.txt | Exactly geoip:ir and geosite:ir with IP ranges first |
-| v1/glinet/ir/banking.txt | Banks and payment gateways |
-| v1/glinet/ir/geosite-category-bank-ir.txt | One group |
-| v1/glinet/ir/parental.txt | Domains only |
-| v1/glinet/de/geoip-de.txt | Example of another country |
-| v1/sing/ir/full-iran.json | sing-box source rule set |
-| v1/xray/ir/full-iran.json | Xray routing fragment, requires a direct outbound |
-| v1/hy/ir/full-iran.txt | Hysteria 2 legacy server ACL, direct outbound |
-| locations.json | Windscribe region and city index |
-| windscribe-serverlist.json | Public community snapshot when using the default source |
-| manifest.json and SHA256SUMS | Source revisions, input hashes and GL.iNet file metrics |
+| [v1/glinet/ir/full-iran.txt](https://saeedkefayati.github.io/route-vpn/v1/glinet/ir/full-iran.txt) | Full GL.iNet selection. The same bytes are available as full iran.txt |
+| [v1/glinet/ir/full-iran-ip-first.txt](https://saeedkefayati.github.io/route-vpn/v1/glinet/ir/full-iran-ip-first.txt) | Full selection with IP ranges first |
+| [v1/glinet/ir/iran-core-ip-first.txt](https://saeedkefayati.github.io/route-vpn/v1/glinet/ir/iran-core-ip-first.txt) | Exactly geoip:ir and geosite:ir with IP ranges first |
+| [v1/glinet/ir/banking.txt](https://saeedkefayati.github.io/route-vpn/v1/glinet/ir/banking.txt) | Banks and payment gateways |
+| [v1/glinet/ir/geosite-category-bank-ir.txt](https://saeedkefayati.github.io/route-vpn/v1/glinet/ir/geosite-category-bank-ir.txt) | One group |
+| [v1/glinet/ir/parental.txt](https://saeedkefayati.github.io/route-vpn/v1/glinet/ir/parental.txt) | Domains only |
+| [v1/glinet/de/geoip-de.txt](https://saeedkefayati.github.io/route-vpn/v1/glinet/de/geoip-de.txt) | Example of another country |
+| [v1/sing/ir/full-iran.json](https://saeedkefayati.github.io/route-vpn/v1/sing/ir/full-iran.json) | sing-box source rule set |
+| [v1/xray/ir/full-iran.json](https://saeedkefayati.github.io/route-vpn/v1/xray/ir/full-iran.json) | Xray routing fragment, requires a direct outbound |
+| [v1/hy/ir/full-iran.txt](https://saeedkefayati.github.io/route-vpn/v1/hy/ir/full-iran.txt) | Hysteria 2 legacy server ACL, direct outbound |
+| [locations.json](https://saeedkefayati.github.io/route-vpn/locations.json) | Windscribe region and city index |
+| [windscribe-serverlist.json](https://saeedkefayati.github.io/route-vpn/windscribe-serverlist.json) | Public community snapshot when using the default source |
+| [Manifest](https://saeedkefayati.github.io/route-vpn/manifest.json) and [checksums](https://raw.githubusercontent.com/saeedkefayati/route-vpn/dist/SHA256SUMS) | Source revisions, input hashes and GL.iNet file metrics |
 
-Raw URL pattern — `https://raw.githubusercontent.com/OWNER/REPO/dist/v1/glinet/ir/full-iran.txt`
-
-jsDelivr pattern — `https://cdn.jsdelivr.net/gh/OWNER/REPO@dist/v1/glinet/ir/full-iran.txt`
-
-To convert a frequently shared selection into a permanent subscription, add an entry to [config/presets.json](config/presets.json) using existing IDs from [config/iran.json](config/iran.json) and push to main. A new name produces two files, one for each order. Only preset and single-set combinations receive a stable text URL. Changing order is a readability feature and does not assign routing priority. Search and group filters narrow the displayed rows. The header checkbox changes only the visible selection. Check the Selected tab before exporting.
+Use [subscriptions.json](config/subscriptions.json) for global combinations and [presets.json](config/presets.json) for Iran. Each preset generates both display orders. Changing order is a readability feature and does not assign routing priority. Search and group filters narrow the displayed rows. The header checkbox changes only the visible selection. Check the Selected tab before exporting.
 
 ## Rules and limits
 
@@ -99,16 +107,6 @@ To convert a frequently shared selection into a permanent subscription, add an e
 
 - `src/sync.ts` obtains and normalizes source data. `src/dat.ts` reads the V2Fly Protobuf fields with a wire reader. The offline snapshot under data is for local builds and pull-request tests. Actions refreshes public sources for each trusted publication and pushes the generated content to dist only.
 - `src/engine.ts` contains the shared merge, lookup and output logic. `src/selection.ts` owns URL parsing. `src/paths.ts` maps compatible selections to static subscriptions. `src/build.ts` produces the site, manifest and offline copy. The English web UI uses local Inter and Lucide icons.
-- Publication fails on invalid inputs, missing groups, empty text, a missing previously tracked file, a count change above the larger of two entries or 20%, or IPv4 coverage changing by more than 10%. These checks flag changes, they do not authenticate data or detect equal-sized substitutions. Investigate failures before selecting reviewed on a manual run. Source hashes from the same publisher are integrity checks. Retain a known-good copy. To roll back, restore a trusted dist snapshot in a new commit and republish the same folder on all mirrors. Avoid force-pushes.
+- Publication checks missing files and unexpected changes in rule counts or IPv4 coverage. See [guard.ts](src/guard.ts) for thresholds and world catalog exceptions. These checks flag changes, they do not authenticate data or detect equal-sized substitutions. Investigate failures before selecting reviewed on a manual run. Source hashes from the same publisher are integrity checks. Retain a known-good copy. To roll back, restore a trusted dist snapshot in a new commit and republish the same folder on all mirrors. Avoid force-pushes.
 - `npm run discover -- "iran geosite in:readme"` and the weekly read-only workflow list candidates. Review tags, update cadence, redistribution terms, coverage and false matches. Discovery never executes external code or changes production sources. This is a curated catalog, not an index of all GitHub repositories.
 - Review upstream licenses in NOTICE.txt. Some upstream lists combine third-party provider records under different terms. No separate license is granted here for those records.
-
-## V2 quick check
-
-Choose GL.iNet VPN → Social and filter by region. Select Meta domains, Twitter IP ranges and Iranian social domains. The Social preset in config/subscriptions.json selects exactly these three sets. Turn on deduplication and Remove comments. Choose IP first. After publication, fetch the following path from the dist branch or Pages.
-
-    v1/glinet/sets/social-ip-first.txt
-
-For a custom world selection, use Make this a daily subscription. Merge the generated entry into config/subscriptions.json with a unique lowercase slug and push main. For the Iran-only catalog use config/presets.json. Shared selection links open HTML. A local offline snapshot built without host settings offers downloads. Commented TXT is for inspection. Keep comments removed for GL.iNet.
-
-Extra Iran feeds are opt-in under the world catalog. The hosted domain feed needs iran.dat for compact Xray references. The RIPE-derived feed has no native Xray reference. Twitter IPs require compatible service data. See NOTICE.txt and Sources for provenance. A tag lookup requires the corresponding data file on the target. Scheduled builds refresh dist, not the snapshot on main.
