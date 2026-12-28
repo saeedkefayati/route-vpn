@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-27T12:57:54.035Z",
+  "date": "2026-12-28T09:46:23.930Z",
   "origins": [
     {
       "repo": "v2fly/domain-list-community",
-      "ref": "20261225104325",
+      "ref": "20261228061912",
       "file": "dlc.dat",
-      "hash": "34559bed1abe78fe55c7955ff2394a05475f901e4504302e216128649b650ad7"
+      "hash": "38bc486977e170136b49856e1bccfe43b35ed718288b1616101e47e6cd8358b2"
     },
     {
       "repo": "Chocolate4U/Iran-sing-box-rules",
@@ -33,9 +33,9 @@
     },
     {
       "repo": "farshidmousavii/iran-ip-ranges",
-      "ref": "daily-2026-12-27",
+      "ref": "daily-2026-12-28",
       "file": "iran-ip-ranges.zip",
-      "hash": "9da84b4a42ac019c12cd6fb58f97242c51b6589326b201e271e9d1d4d04cc0a0"
+      "hash": "1b5adfcfcf3574017e37d4e901468a8830cffb80b3c6f84e1c25b77e4b170c80"
     },
     {
       "repo": "bootmortis/iran-hosted-domains",
@@ -46,7 +46,7 @@
     {
       "repo": "tn3w/Windscribe-IPs",
       "ref": "master",
-      "hash": "a851a9a55dad4f4d444229bfe6e74b6e196d85562709364fa4cd7be00c3391f2",
+      "hash": "b674e322bfd8b6d1dcf7d8fd389bcf22e57a894dae00ae2be4055465afdc7a16",
       "file": "windscribe_serverlist.json"
     }
   ],
@@ -916,8 +916,8 @@
       "coverage": 0
     },
     "v1/glinet/world/geosite-alphabet.txt": {
-      "count": 836,
-      "sha256": "620650cdb3dc4d331b1aecbaccffd6ca085f6fd3119c970f971649a37a387577",
+      "count": 850,
+      "sha256": "791c5f6296475e41170e29a98f19163e52c1d42eaa8b365c48958feb322af609",
       "removed": 67,
       "omitted": 78,
       "coverage": 0
@@ -1980,17 +1980,17 @@
       "coverage": 0
     },
     "v1/glinet/world/geosite-category-ai-!cn.txt": {
-      "count": 217,
-      "sha256": "198f0151abf9acd1add4c16b15593ebbd76ed059d19336541df14ab0a0e872e5",
+      "count": 218,
+      "sha256": "d5f433a89b1231fa6e845ef2c51348861b9846ae2dd2b12cdcea0cb14151c9f3",
       "removed": 0,
-      "omitted": 37,
+      "omitted": 38,
       "coverage": 0
     },
     "v1/glinet/world/geosite-category-ai-chat-!cn.txt": {
-      "count": 217,
-      "sha256": "198f0151abf9acd1add4c16b15593ebbd76ed059d19336541df14ab0a0e872e5",
+      "count": 218,
+      "sha256": "d5f433a89b1231fa6e845ef2c51348861b9846ae2dd2b12cdcea0cb14151c9f3",
       "removed": 0,
-      "omitted": 37,
+      "omitted": 38,
       "coverage": 0
     },
     "v1/glinet/world/geosite-category-ai-cn.txt": {
@@ -2148,8 +2148,8 @@
       "coverage": 0
     },
     "v1/glinet/world/geosite-category-companies.txt": {
-      "count": 7489,
-      "sha256": "66cc625dcbefe15ca20910c935f90c5759d7f0347547c142f8b8dd34b88aed9b",
+      "count": 7503,
+      "sha256": "2a7d5479f33fe394b18d77b00f1f374651cd280ea93947749c90c77862859d7f",
       "removed": 583,
       "omitted": 180,
       "coverage": 0
@@ -2239,8 +2239,8 @@
       "coverage": 0
     },
     "v1/glinet/world/geosite-category-education-ru.txt": {
-      "count": 21,
-      "sha256": "f29175c19e2e508cdf7b1e053cfaa10b341b7ec6e3564f803e0b0f7f633ac707",
+      "count": 22,
+      "sha256": "95c216b302db661b2eb5b4f67685ac6d26187be84908257e283e19ed8ebdd903",
       "removed": 0,
       "omitted": 0,
       "coverage": 0
@@ -2274,10 +2274,10 @@
       "coverage": 0
     },
     "v1/glinet/world/geosite-category-entertainment.txt": {
-      "count": 2023,
-      "sha256": "826181b63a6347d22e953781bd8d7396be9cc49249e2ac214747cbf1f4798eb3",
+      "count": 2034,
+      "sha256": "78d141cac8c665f82ef5ca2d18b026fc3779867b2173d3806f45a581eae3ee02",
       "removed": 12,
-      "omitted": 158,
+      "omitted": 162,
       "coverage": 0
     },
     "v1/glinet/world/geosite-category-entertainment-cn.txt": {
@@ -4661,8 +4661,8 @@
       "coverage": 0
     },
     "v1/glinet/world/geosite-geolocation-!cn.txt": {
-      "count": 24156,
-      "sha256": "5d2b901a001805b45cb4062542b330acdaf2c9aca36451f20a60ab543f05ad8f",
+      "count": 24170,
+      "sha256": "666d95f4380bb8f1d2ba60326a5fdceeef69bd8bf5254a3b45340d86965c9c64",
       "removed": 653,
       "omitted": 413,
       "coverage": 0
@@ -4850,24 +4850,24 @@
       "coverage": 0
     },
     "v1/glinet/world/geosite-google.txt": {
-      "count": 826,
-      "sha256": "7be230f390620dcfb0f8dea667f830d9f3f48c82fb78a1b8b9af6743614f6faa",
+      "count": 840,
+      "sha256": "d9c704f17310efb865d8509b316b179bb97888b2491785fdfa58f4dc098b7358",
       "removed": 67,
       "omitted": 78,
       "coverage": 0
     },
     "v1/glinet/world/geosite-google-deepmind.txt": {
-      "count": 44,
-      "sha256": "722a865d1336e7b741f8b2db911b7515265ecad408b56c91b537e46c080bafff",
+      "count": 45,
+      "sha256": "d2a1a042488a68f9e36aa9657644ef64a69c69a38417db64d11d4f4e1d9f736b",
       "removed": 0,
-      "omitted": 17,
+      "omitted": 18,
       "coverage": 0
     },
     "v1/glinet/world/geosite-google-gemini.txt": {
-      "count": 44,
-      "sha256": "722a865d1336e7b741f8b2db911b7515265ecad408b56c91b537e46c080bafff",
+      "count": 45,
+      "sha256": "d2a1a042488a68f9e36aa9657644ef64a69c69a38417db64d11d4f4e1d9f736b",
       "removed": 0,
-      "omitted": 17,
+      "omitted": 18,
       "coverage": 0
     },
     "v1/glinet/world/geosite-google-play.txt": {
@@ -11150,10 +11150,10 @@
       "coverage": 0
     },
     "v1/glinet/world/geosite-youtube.txt": {
-      "count": 176,
-      "sha256": "e86354d4f6a43509d0bffe564e215e91e06b102486f3d5c390c165e949ee2b86",
+      "count": 187,
+      "sha256": "6b422be86a160b55f4b178e1cceb3fa0747f0897b0569754fb5d0604fe52b59e",
       "removed": 1,
-      "omitted": 2,
+      "omitted": 6,
       "coverage": 0
     },
     "v1/glinet/world/geosite-youzan.txt": {
@@ -11577,17 +11577,17 @@
       "coverage": 49152
     },
     "v1/glinet/sets/ai-ip-first.txt": {
-      "count": 465,
-      "sha256": "213b41716e2128491fe581317f6239b832e8271f86ae450cf226369298f040d4",
+      "count": 466,
+      "sha256": "456dac5e95334b88ee853076a789cb9afc435f14ba8042a0c6ec575ce89454d1",
       "removed": 0,
-      "omitted": 27,
+      "omitted": 28,
       "coverage": 75840
     },
     "v1/glinet/sets/ai.txt": {
-      "count": 465,
-      "sha256": "961e9a9e7182741e544dfdb998b7c99b3d79bf39c57dcccc7f92ee24aed7c570",
+      "count": 466,
+      "sha256": "c47f2f20cc210baf2560ab161356501e711f26e766cdec91dd23932cee97c382",
       "removed": 0,
-      "omitted": 27,
+      "omitted": 28,
       "coverage": 75840
     },
     "v1/glinet/ad/geoip-ad.txt": {
