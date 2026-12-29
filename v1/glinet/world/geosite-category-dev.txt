@@ -31,6 +31,7 @@ artixlinux.org
 askubuntu.com
 atom.io
 atscaleconference.com
+azurecr.cn
 azurecr.io
 badgen.net
 bintray.com

@@ -415,6 +415,7 @@ gemini.google.com
 gemini.gstatic.com
 gemma.ai
 generativeai.google
+google.ai
 host.livekit.cloud
 jules.google
 jules.google.com

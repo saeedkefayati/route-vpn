@@ -395,6 +395,7 @@ maritimebank.com
 mc.yandex.ru
 mcc250.pub.3gppnetwork.org
 mcs.st
+mediascope.net
 medrocket.me
 medsi.com
 medsi.pro
@@ -700,6 +701,7 @@ tinkoff.ai
 tinkoffmobile.com
 tips.tips
 tiwi.pro
+tns-counter.ru
 tochka-tech.com
 tochka.com
 tok.media
@@ -848,6 +850,8 @@ xn--e1adjldbbpv.xn--90ais
 xn--h1ao.site
 ya.cc
 yadi.sk
+yadro.com
+yadro.ru
 yads.tech
 yandex-ad.cn
 yandex-bank.net

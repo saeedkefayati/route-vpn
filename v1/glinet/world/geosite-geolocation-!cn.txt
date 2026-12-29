@@ -1287,6 +1287,7 @@ alienware.ro
 alienware.se
 alienware.us
 alive-project.com
+alive.bar
 aliveipc.com
 aliveitsm.com
 aliveprofiler.com
@@ -9396,6 +9397,7 @@ google-analytics.com
 google-syndication.com
 google.ad
 google.ae
+google.ai
 google.al
 google.am
 google.as
@@ -11380,6 +11382,7 @@ instawank.com
 instgram.com
 instituteofwar.org
 insuyo.xyz
+int-azure-api.net
 intagram.com
 intagrm.com
 intc.com
@@ -14900,6 +14903,7 @@ namemybeats.com
 namethatporn.com
 namethatpornad.com
 nan-net.com
+nano.org
 nantobank.co.jp
 naoconto.com
 napiszex.com
@@ -17888,6 +17892,7 @@ regex101.com
 regiongold.com
 registerhulu.com
 registeridm.com
+regprivate.ru
 reiporno.com
 relateiq.com
 remirepo.net
@@ -19599,6 +19604,7 @@ starlink.com
 starott.com
 starp2p.com
 starplus.com
+starrails.com
 starship-ent.com
 starsze.icu
 start.com
@@ -19668,6 +19674,7 @@ steamygamer.com
 steelbrick.com
 steemit.com
 steezylist.com
+stel.com
 stellasora.global
 stellasora.jp
 stepdaughter.love
@@ -21113,6 +21120,7 @@ usocial.pro
 usvimosquito.com
 usvimosquitoproject.com
 utdstc.com
+utopia.cool
 uug22.com
 uug23.com
 uug25.com
@@ -21153,6 +21161,7 @@ v0.com
 v0.dev
 v2ex.co
 v2ex.com
+v2ex.pro
 v2fly.org
 v2ph.com
 v2ray.com
@@ -22444,6 +22453,7 @@ willberis.ru
 willyporn.com
 wimpmusic.com
 windows-int.net
+windows-ppe.net
 windows.com
 windows.net
 windows.nl
