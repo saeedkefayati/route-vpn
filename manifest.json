@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-31T09:23:27.907Z",
+  "date": "2027-01-01T09:44:15.598Z",
   "origins": [
     {
       "repo": "v2fly/domain-list-community",
-      "ref": "20261231063245",
+      "ref": "20270101043415",
       "file": "dlc.dat",
-      "hash": "1348511b7f8711e7c6f533847884f62c48269d86950663f58126c8ff0053468b"
+      "hash": "799f86272a7d1671c19d4b377e6ff991d29a19afc5db40ab2a1992fc503027e5"
     },
     {
       "repo": "Chocolate4U/Iran-sing-box-rules",
-      "ref": "88a0b89556b24b649031c237c725a72e81e96ff9",
+      "ref": "9a48b9f53c6880366371a95ef0a244c85b765a4a",
       "file": "geoip-ir.srs",
-      "hash": "88fabeeaece8b034f6b6f974af61ca283c15f07d8e2962d6ba354fa1804643e2"
+      "hash": "62891d0e537c4a907bffa1a3d50ecd6155cbd31b927561009ae3f2ff5ee32007"
     },
     {
       "repo": "Chocolate4U/Iran-v2ray-rules",
-      "ref": "202612301212",
+      "ref": "202612311240",
       "file": "geoip-services.dat",
-      "hash": "3512c83c0c9e60cc4390af7b87dbbe38ad38b26db579fea7e554c8e96e462f4a"
+      "hash": "efde8f1bab988207879ace11fc8f2982c8ba335ef86ce061cfcbeb8938188891"
     },
     {
       "repo": "v2fly/geoip",
@@ -27,15 +27,15 @@
     },
     {
       "repo": "Chocolate4U/Iran-sing-box-rules",
-      "ref": "88a0b89556b24b649031c237c725a72e81e96ff9",
+      "ref": "9a48b9f53c6880366371a95ef0a244c85b765a4a",
       "file": "geosite-ir.srs",
       "hash": "59ad4f15d78b27017315da1de79ebb3250ad1ba7a870b2424319285f7864cbe0"
     },
     {
       "repo": "farshidmousavii/iran-ip-ranges",
-      "ref": "daily-2026-12-31",
+      "ref": "daily-2027-01-01",
       "file": "iran-ip-ranges.zip",
-      "hash": "8e34c65087c14ee6a032c831f2a7215860d89ef2de299ae9cd58bd3401143713"
+      "hash": "c85cef58db09400285961e03f2924118eab3fae80e869baba7b874c5782ff4c4"
     },
     {
       "repo": "bootmortis/iran-hosted-domains",
@@ -46,7 +46,7 @@
     {
       "repo": "tn3w/Windscribe-IPs",
       "ref": "master",
-      "hash": "ba0583569039b7dfceb8de99190509c9cb9562f8ad9361628a710874afd3f6dc",
+      "hash": "cf33d6cca9e4c8e757e192ccd067ea6b2bd90298f022f74d577f94a74f2e10c7",
       "file": "windscribe_serverlist.json"
     }
   ],
@@ -321,11 +321,11 @@
       "coverage": 0
     },
     "v1/glinet/ir/geoip-ir.txt": {
-      "count": 2449,
-      "sha256": "40e22ba66a5e548f0293c4658567a975404d7b16ac5aea9acf7f2afad15981ee",
+      "count": 2375,
+      "sha256": "27981b3d120de74fb5a9dd759176366cc4c72c915f26fa4ed3550a6e70965e41",
       "removed": 0,
       "omitted": 647,
-      "coverage": 10987650
+      "coverage": 10987658
     },
     "v1/glinet/ir/geosite-category-bank-ir.txt": {
       "count": 32,
@@ -433,18 +433,18 @@
       "coverage": 0
     },
     "v1/glinet/ir/iran-core-ip-first.txt": {
-      "count": 60000,
-      "sha256": "c399c48cd3719d6120f4ef0fdd3183fe95cc54ef240dc232538dc23eb5b3c51c",
+      "count": 59926,
+      "sha256": "3cd97665f42df6fe87baed0b4352346708fff96cd17719b0caf33d6305f25f91",
       "removed": 0,
       "omitted": 655,
-      "coverage": 10987650
+      "coverage": 10987658
     },
     "v1/glinet/ir/iran-core.txt": {
-      "count": 60000,
-      "sha256": "e33b1948d7984a9c4ae78fb4673783e6fb9daa3710028e7242100acf584a177a",
+      "count": 59926,
+      "sha256": "4fa41f9aa4409dbbc57fa0b3c8903bbf829cc46dee9f212658d8e1b1cc65279b",
       "removed": 0,
       "omitted": 655,
-      "coverage": 10987650
+      "coverage": 10987658
     },
     "v1/glinet/ir/banking-ip-first.txt": {
       "count": 48,
@@ -461,31 +461,31 @@
       "coverage": 0
     },
     "v1/glinet/ir/full-iran.txt": {
-      "count": 60174,
-      "sha256": "1856c93c396a78d0e1f07a5158e63470c22776dd97368f51001e2a218c91b588",
+      "count": 60100,
+      "sha256": "2518185f1c561ce34b9d63f9c7cc50f0102e544d8e393dc80e9a41142b55a433",
       "removed": 338,
       "omitted": 659,
-      "coverage": 10987650
+      "coverage": 10987658
     },
     "v1/glinet/ir/full iran.txt": {
-      "count": 60174,
-      "sha256": "1856c93c396a78d0e1f07a5158e63470c22776dd97368f51001e2a218c91b588",
+      "count": 60100,
+      "sha256": "2518185f1c561ce34b9d63f9c7cc50f0102e544d8e393dc80e9a41142b55a433",
       "removed": 338,
       "omitted": 659,
-      "coverage": 10987650
+      "coverage": 10987658
     },
     "v1/glinet/ir/full-iran-ip-first.txt": {
-      "count": 60174,
-      "sha256": "1dc930e055cce6e651eedd96b15b58a33cab971165925b286f5b73ad4e626e06",
+      "count": 60100,
+      "sha256": "53c8fc0e5a7297fca8aca7efbe3f8c26282ea8259d1ffc39f1103568cf54ecbe",
       "removed": 338,
       "omitted": 659,
-      "coverage": 10987650
+      "coverage": 10987658
     },
     "v1/glinet/ir/parental.txt": {
       "count": 57725,
       "sha256": "88efcce74e96e266ecf341e6a49d991cf73f6c12345280de459002e6bd4207cd",
       "removed": 338,
-      "omitted": 3108,
+      "omitted": 3034,
       "coverage": 0
     },
     "v1/glinet/world/geosite-0x0.txt": {
@@ -2064,8 +2064,8 @@
       "coverage": 0
     },
     "v1/glinet/world/geosite-category-bank-ru.txt": {
-      "count": 359,
-      "sha256": "37bc54ecaadd0d5a69dc13ac558fe57e0bf854029c489e4107bf36a45e231e54",
+      "count": 361,
+      "sha256": "e8d3a033cabe348561f50cd60c6959f01bd7584408a6c4728ad0c30d21c70f9e",
       "removed": 3,
       "omitted": 0,
       "coverage": 0
@@ -2295,8 +2295,8 @@
       "coverage": 0
     },
     "v1/glinet/world/geosite-category-finance.txt": {
-      "count": 1271,
-      "sha256": "f6e37ed511980b2bc09fd0ef4c260e9ec32c7797b2b20ade2111aa204af4de1d",
+      "count": 1273,
+      "sha256": "e7d7d50ebaf3f3d2ba874a7edb7748a80bf19fb17d337653ab0864db9581191c",
       "removed": 3,
       "omitted": 3,
       "coverage": 0
@@ -2610,8 +2610,8 @@
       "coverage": 0
     },
     "v1/glinet/world/geosite-category-public-tracker.txt": {
-      "count": 251,
-      "sha256": "37bebab93a0590a00477af3c812b049f327ae44fa3678ded1ba0215155b16192",
+      "count": 252,
+      "sha256": "b802dc0a7befd0ea65ed94ae83cde9e894c6f9c5ea96be1daeca1896ea432a18",
       "removed": 0,
       "omitted": 18,
       "coverage": 0
@@ -11591,17 +11591,17 @@
       "coverage": 15104
     },
     "v1/glinet/world/geoip-tor.txt": {
-      "count": 739,
-      "sha256": "392d360dcc578aaebe3804bb7c51e74e1971788ef93483d3724e316ba5d0dff9",
+      "count": 734,
+      "sha256": "7cb1674a9340303c10437cb06ef9c3414d6c2e9081149decc7499e4304118547",
       "removed": 0,
       "omitted": 0,
-      "coverage": 1347
+      "coverage": 1342
     },
     "v1/glinet/world/geoip-twitter.txt": {
       "count": 17,
       "sha256": "f3508055eea14716a5fe983aa045117c995e8846a087b5560eb1cbee375b6558",
       "removed": 0,
-      "omitted": 6,
+      "omitted": 5,
       "coverage": 49152
     },
     "v1/glinet/world/geosite-ir.txt": {
@@ -11612,24 +11612,24 @@
       "coverage": 0
     },
     "v1/glinet/world/geoip-ir.txt": {
-      "count": 2449,
-      "sha256": "40e22ba66a5e548f0293c4658567a975404d7b16ac5aea9acf7f2afad15981ee",
+      "count": 2375,
+      "sha256": "27981b3d120de74fb5a9dd759176366cc4c72c915f26fa4ed3550a6e70965e41",
       "removed": 0,
       "omitted": 647,
-      "coverage": 10987650
+      "coverage": 10987658
     },
     "v1/glinet/sets/social-ip-first.txt": {
       "count": 577,
       "sha256": "71e3685adef14c2596fa7706dc2701d873ff26a331bfa86758b7cab2e2f7a14e",
       "removed": 4,
-      "omitted": 9,
+      "omitted": 8,
       "coverage": 49152
     },
     "v1/glinet/sets/social.txt": {
       "count": 577,
       "sha256": "bfe43230f85e694fac3664c313e5f8dceb9377d357e914c527686f8294973fe6",
       "removed": 4,
-      "omitted": 9,
+      "omitted": 8,
       "coverage": 49152
     },
     "v1/glinet/sets/ai-ip-first.txt": {
