@@ -1,5 +1,5 @@
 755f40f9ec0dc990647da27206d3b49d2e63f4da92efd1c907f661e855f11baf  v1/glinet/ir/geosite-ir.txt
-27981b3d120de74fb5a9dd759176366cc4c72c915f26fa4ed3550a6e70965e41  v1/glinet/ir/geoip-ir.txt
+5c363a9dd3dcc7de8ddee6b561e1d47a88c53e9fdf8f6da40a2f95635fe06c90  v1/glinet/ir/geoip-ir.txt
 729c76d27e4dfd9a51173b9eab494d1863d2001e2550b7b203190fd139f14f02  v1/glinet/ir/geosite-category-bank-ir.txt
 cfe3141007f38b27c2972f1989482e872290ae3d6bd35b2c99350d5e5187d0da  v1/glinet/ir/geosite-category-bourse-ir.txt
 dd78bb6156b877cd1a800e37def32be737079b267b4532516f04b22396653d09  v1/glinet/ir/geosite-category-payment-ir.txt
@@ -15,13 +15,13 @@ e4945145c0da8ec6d91f397a5859a75d0f8f4f1f1f0ff74bf26f9ef2d3f70c60  v1/glinet/ir/g
 ac5afbe4540c73b0006f9283cb3e1490b484c45ab1437fa62bd93deb5c24715f  v1/glinet/ir/geosite-category-tech-ir.txt
 f06f35002f1c369525770dba3f91d049db429ebe17db577575a103ef380a8f06  v1/glinet/ir/geosite-category-travel-ir.txt
 5d5fdd798b4732ad03b2cbea763e84483094e601dd3a291bba7857971fea4151  v1/glinet/ir/geosite-category-ir.txt
-3cd97665f42df6fe87baed0b4352346708fff96cd17719b0caf33d6305f25f91  v1/glinet/ir/iran-core-ip-first.txt
-4fa41f9aa4409dbbc57fa0b3c8903bbf829cc46dee9f212658d8e1b1cc65279b  v1/glinet/ir/iran-core.txt
+b0cc4511e05973c3b200cd90b58c9972f0ba1d6353a5f536b52c319cd05caeaa  v1/glinet/ir/iran-core-ip-first.txt
+5e7164bf9c82de7f0f7bdafac06eab8b4d7e3b809edbe115b2519f18ca98e0f8  v1/glinet/ir/iran-core.txt
 65bd4609094ec97bd499e3348a6d0d975431fa8ef2fe314988690a0d0a1132fd  v1/glinet/ir/banking-ip-first.txt
 65bd4609094ec97bd499e3348a6d0d975431fa8ef2fe314988690a0d0a1132fd  v1/glinet/ir/banking.txt
-2518185f1c561ce34b9d63f9c7cc50f0102e544d8e393dc80e9a41142b55a433  v1/glinet/ir/full-iran.txt
-2518185f1c561ce34b9d63f9c7cc50f0102e544d8e393dc80e9a41142b55a433  v1/glinet/ir/full iran.txt
-53c8fc0e5a7297fca8aca7efbe3f8c26282ea8259d1ffc39f1103568cf54ecbe  v1/glinet/ir/full-iran-ip-first.txt
+6e6ea468dca5b8c9a79d18b3729fd291ea2b733b95d39beb48f65511e5b4d3ae  v1/glinet/ir/full-iran.txt
+6e6ea468dca5b8c9a79d18b3729fd291ea2b733b95d39beb48f65511e5b4d3ae  v1/glinet/ir/full iran.txt
+9193cd7ec861d4c90c7c10ffe8b1a4af4b69704d0097ace4feb4ffbe67a98d79  v1/glinet/ir/full-iran-ip-first.txt
 88efcce74e96e266ecf341e6a49d991cf73f6c12345280de459002e6bd4207cd  v1/glinet/ir/parental.txt
 38b1cd675b55ed30e817e17c5837b8937afb5cc4d91fc6b6e5b0bf0284d5c13a  v1/glinet/world/geosite-0x0.txt
 fd5456ab1f8be854e42755e70b2fbb24e37c7aad57d5946c399618fc6c6dbbfc  v1/glinet/world/geosite-115.txt
@@ -329,7 +329,7 @@ a7abd7916ecd6bfb3822f8ac48b577c81b826571f33644a9fde943180f0bb7f2  v1/glinet/worl
 b802dc0a7befd0ea65ed94ae83cde9e894c6f9c5ea96be1daeca1896ea432a18  v1/glinet/world/geosite-category-public-tracker.txt
 8c14f7fec723f5cca65e94cc75adc87b9f7ff031d82106168b71cf0e949c86d6  v1/glinet/world/geosite-category-remote-control.txt
 ba5a3fb81c3e71a35e7688bb76bc58d2bed1cd12c27f62688ca26e7ee216978f  v1/glinet/world/geosite-category-retail-ru.txt
-515f254eb6915d0de535486772c0e44cfc2438d93ee8b41d7d60496323cce304  v1/glinet/world/geosite-category-ru.txt
+a631e983d4550d768a5f65c5915dcfda95970016e6473837346d096628063dfa  v1/glinet/world/geosite-category-ru.txt
 4c76473daf9c81800d6d940a1d2de74e3dd7678130c7ff97f2ff5690110bf9cd  v1/glinet/world/geosite-category-scholar-!cn.txt
 3e4e4a005240dc65a0165642184124e31047fb3bbbe1e8c21d6106cd09a55354  v1/glinet/world/geosite-category-scholar-cn.txt
 94b4d5582d396b1f7a6019d3e69b57b2b5eb806be7aaf2a0f4167e3ac10ca1aa  v1/glinet/world/geosite-category-scholar-hk.txt
@@ -1589,10 +1589,10 @@ ff53f74b79521809c4eb6f360e38f6009ba0b31f7210b9f34ffec79729b03e45  v1/glinet/worl
 d2724b0c61f480db65b875742d55bd260f77e928e570f26d6136fcc7b3e86e96  v1/glinet/world/geosite-zynga.txt
 1212df6107e38b347c8ef1fe283f3dd95288d20ab0b7e2729c798ce4f55e80ad  v1/glinet/world/geoip-ripe-ir.txt
 8ddb0d18c4c55bb46cf63688b8fe3a54ada9e23a982a38ff0d8babe5091f1c1d  v1/glinet/world/geosite-hosted-ir.txt
-fc8484fbcee1080c3e12beb74075cc5ca2a6a3924e36c95ce14962835e77ca9c  v1/glinet/world/geoip-amazon.txt
+d18e989cc09a1f3da8833d061b2375966e0202fba2def4381067240fd3aa0b02  v1/glinet/world/geoip-amazon.txt
 fbdae4156fe11adc756f627ef685e4f30859f24bac8c77bb575989906e15cad9  v1/glinet/world/geoip-arvancloud.txt
 9c3c2f7633677d0073bdf3d8a126551e9aa44726840c24931d89d9a4e08142d8  v1/glinet/world/geoip-bing.txt
-f016c843708d27d2783231d21177b2d78bdc0a2886629a9809204d036db783fb  v1/glinet/world/geoip-cloudflare.txt
+9047574444ce7e71d8544764e749a161d8a5e6c4cda4f73bea558dfdfe4d9f75  v1/glinet/world/geoip-cloudflare.txt
 726e321a340d9386e13083b36844210b0b6f0c58d7b1ee9b4bc981f2a760b8d9  v1/glinet/world/geoip-cloudfront.txt
 72b0daf195abf92911a6a759bfc102bcf0a9882381371b0b185eb68c5174fb68  v1/glinet/world/geoip-derakcloud.txt
 e7930fb979c8e2d4b6c8a545ee8930ba0b8f9663475c54263b0e4c55fe161a04  v1/glinet/world/geoip-digitalocean.txt
@@ -1600,7 +1600,7 @@ c9551be48880fb4657ace86c9d55e60caa6aa45969a4fd84a917ddcac2e352f8  v1/glinet/worl
 e11bad361f1c529b14c27192a6038057518f0575d31a284085ef90dcdc9c1f3e  v1/glinet/world/geoip-fastly.txt
 edebdc9de14b08755df23d54e417d43595fe6c35e321649514b9655983c1f4ed  v1/glinet/world/geoip-gcore.txt
 a7a2d8446a7502982a4895e83a3cc00de5fed1fff2c03b7e2586b61ff33bfd5e  v1/glinet/world/geoip-github.txt
-3ab7d0d26cead92eaddc15d17105e817af292b16cd732e1c2a2c41749516d88c  v1/glinet/world/geoip-google.txt
+6523bb6466f3cc32ce105442bff0ff6aedfe5e01c4313e154ca491240deb348d  v1/glinet/world/geoip-google.txt
 f5631944a30dcca094ea873e5cb4d4dc24c46aff473c24d2e4bf462950a28082  v1/glinet/world/geoip-iranserver.txt
 fecc1e09e604341621b9749f241f143688abcb269a53347c28a064abee87a92b  v1/glinet/world/geoip-linode.txt
 9246d5265fdf419d37e1a0cfc766786f090d5646636cfc864486c075d51ab43c  v1/glinet/world/geoip-microsoft.txt
@@ -1609,10 +1609,10 @@ fecc1e09e604341621b9749f241f143688abcb269a53347c28a064abee87a92b  v1/glinet/worl
 fdf5df1946d329ea350ca5bab87a087ae5f6215102aa5f1a872226857df01d70  v1/glinet/world/geoip-oracle.txt
 b44c6b0eb54542d8b264a46cc3f19688be0ae6e5c9b3b831a7d8678a61daae3d  v1/glinet/world/geoip-parspack.txt
 06cc07c538a5d9da8fe7f27f325621cf56ea89fe4928199a62f32a05056d1476  v1/glinet/world/geoip-telegram.txt
-7cb1674a9340303c10437cb06ef9c3414d6c2e9081149decc7499e4304118547  v1/glinet/world/geoip-tor.txt
+fd020dd8457a9644b4db1272bd3ec92dcf1993f0362e87ca816173a9104452e0  v1/glinet/world/geoip-tor.txt
 f3508055eea14716a5fe983aa045117c995e8846a087b5560eb1cbee375b6558  v1/glinet/world/geoip-twitter.txt
 755f40f9ec0dc990647da27206d3b49d2e63f4da92efd1c907f661e855f11baf  v1/glinet/world/geosite-ir.txt
-27981b3d120de74fb5a9dd759176366cc4c72c915f26fa4ed3550a6e70965e41  v1/glinet/world/geoip-ir.txt
+5c363a9dd3dcc7de8ddee6b561e1d47a88c53e9fdf8f6da40a2f95635fe06c90  v1/glinet/world/geoip-ir.txt
 71e3685adef14c2596fa7706dc2701d873ff26a331bfa86758b7cab2e2f7a14e  v1/glinet/sets/social-ip-first.txt
 bfe43230f85e694fac3664c313e5f8dceb9377d357e914c527686f8294973fe6  v1/glinet/sets/social.txt
 d100fb516eb022503724f1d27fda101fb1f8c8156dfb7ab2385b0e3640c74e89  v1/glinet/sets/ai-ip-first.txt
